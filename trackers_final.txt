@@ -530,8 +530,8 @@ http://211.75.210.123/announce
 http://211.75.210.123:6969/announce
 http://211.75.210.220/announce
 http://211.75.210.220:6969/announce
+http://211.75.210.221/announce
 http://211.75.210.221:6969/announce
-http://211.75.210.221:80/announce
 http://211.75.29.254:6969/announce
 http://211.97.119.76:2710/announce
 http://211.97.119.88:2710/announce
@@ -1800,7 +1800,7 @@ https://tr-zhuqiy-1.dgj055.icu/announce
 https://tr-zhuqiy-2.dgj055.icu/announce
 https://tr.aag.moe/announce
 https://tr.abiir.top:443/announce
-https://tr.abir.ga:443/announce
+https://tr.abir.ga/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
@@ -2533,6 +2533,7 @@ udp://216.238.80.236:3074/announce
 udp://217.156.123.49:1337/announce
 udp://217.30.10.77:6969/announce
 udp://217.60.21.180:6969/announce
+udp://217.60.21.96:6969/announce
 udp://220.130.15.30:6969/announce
 udp://220.130.15.30:80/announce
 udp://220.200.35.117:2710/announce
