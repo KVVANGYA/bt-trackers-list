@@ -237,6 +237,7 @@ http://177.112.215.129:6969/announce
 http://177.112.215.131:6969/announce
 http://177.112.215.133:6969/announce
 http://177.112.215.160:6969/announce
+http://177.112.215.226:6969/announce
 http://177.112.215.4:6969/announce
 http://177.112.215.99:6969/announce
 http://177.139.44.145:6969/announce
@@ -530,8 +531,8 @@ http://211.75.210.123/announce
 http://211.75.210.123:6969/announce
 http://211.75.210.220/announce
 http://211.75.210.220:6969/announce
+http://211.75.210.221/announce
 http://211.75.210.221:6969/announce
-http://211.75.210.221:80/announce
 http://211.75.29.254:6969/announce
 http://211.97.119.76:2710/announce
 http://211.97.119.88:2710/announce
@@ -2203,6 +2204,7 @@ udp://177.112.215.129:6969/announce
 udp://177.112.215.131:6969/announce
 udp://177.112.215.133:6969/announce
 udp://177.112.215.160:6969/announce
+udp://177.112.215.226:6969/announce
 udp://177.112.215.4:6969/announce
 udp://177.112.215.99:6969/announce
 udp://177.139.44.145:6969/announce
@@ -3416,6 +3418,7 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.ex.ua:80/announce
 udp://tracker.exe.in.th:6969/announce
 udp://tracker.farted.net:6969/announce
+udp://tracker.fastpeer.top:6969/announce
 udp://tracker.fatkhoala.org:13710/announce
 udp://tracker.fatkhoala.org:13790/announce
 udp://tracker.filemail.com:6969/announce
