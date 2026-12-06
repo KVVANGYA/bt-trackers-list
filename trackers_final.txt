@@ -423,6 +423,7 @@ http://189.79.13.198:6969/announce
 http://190.22.34.84:1337/announce
 http://190.22.49.98:1337/announce
 http://190.22.55.78:1337/announce
+http://190.22.59.205:1337/announce
 http://191.23.121.129:6969/announce
 http://191.23.62.111:6969/announce
 http://191.23.62.139:6969/announce
@@ -1184,6 +1185,7 @@ http://smurfsoft.com:6969/announce
 http://sound-park.world:443/announce
 http://sparkle.ghostchu-services.top:443/announce
 http://speedtest.iperson.xyz:6969/announce
+http://static.nyap2p.com:8080/announce
 http://sugoi.pomf.se/announce
 http://sukebei.tracker.wf:8888/announce
 http://supertracker.cc.cd/announce
@@ -1802,7 +1804,7 @@ https://tr-zhuqiy-1.dgj055.icu/announce
 https://tr-zhuqiy-2.dgj055.icu/announce
 https://tr.aag.moe/announce
 https://tr.abiir.top:443/announce
-https://tr.abir.ga/announce
+https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
@@ -1879,7 +1881,7 @@ https://tracker.flashtorrents.org:6969/announce
 https://tracker.foreverpirates.co:443/announce
 https://tracker.fr.eu.org/announce
 https://tracker.gbitt.info:443/announce
-https://tracker.gcrenwp.top/announce
+https://tracker.gcrenwp.top:443/announce
 https://tracker.gcrreen.xyz/announce
 https://tracker.ghostchu-services.top/announce
 https://tracker.grepler.com:6969/announce
@@ -2021,6 +2023,7 @@ https://trakx.herokuapp.com:443/announce
 https://trunker.ghostchu-services.top/announce
 https://ttk.pp.ua/announce
 https://ttracker.just-h.party:443/announce
+https://tycho.sytes.net:443/announce
 https://voxhost.fr:443/announce
 https://w.wwwww.wtf/announce
 https://wolf.parrot.run/announce
@@ -2382,6 +2385,7 @@ udp://190.146.242.81:6969/announce
 udp://190.22.34.84:1337/announce
 udp://190.22.49.98:1337/announce
 udp://190.22.55.78:1337/announce
+udp://190.22.59.205:1337/announce
 udp://191.101.229.236:1337/announce
 udp://191.23.121.129:6969/announce
 udp://191.23.62.111:6969/announce
