@@ -423,6 +423,7 @@ http://189.79.13.111:6969/announce
 http://189.79.13.198:6969/announce
 http://190.22.34.84:1337/announce
 http://190.22.49.98:1337/announce
+http://190.22.53.145:1337/announce
 http://190.22.55.78:1337/announce
 http://190.22.59.205:1337/announce
 http://191.23.121.129:6969/announce
@@ -513,8 +514,8 @@ http://211.20.122.47:6969/announce
 http://211.22.29.93/announce
 http://211.23.142.127/announce
 http://211.23.142.127:6969/announce
+http://211.75.205.187/announce
 http://211.75.205.187:6969/announce
-http://211.75.205.187:80/announce
 http://211.75.205.188:6969/announce
 http://211.75.205.188:80/announce
 http://211.75.205.189/announce
@@ -2059,7 +2060,6 @@ udp://107.150.14.110:6969/announce
 udp://107.175.221.194:6969/announce
 udp://107.182.30.76.16clouds.com:6969/announce
 udp://107.189.11.58:6969/announce
-udp://107.189.2.131:1337/announce
 udp://107.189.3.200:6969/announce
 udp://107.189.4.235:1337/announce
 udp://107.189.7.165:6969/announce
@@ -2386,6 +2386,7 @@ udp://189.79.13.198:6969/announce
 udp://190.146.242.81:6969/announce
 udp://190.22.34.84:1337/announce
 udp://190.22.49.98:1337/announce
+udp://190.22.53.145:1337/announce
 udp://190.22.55.78:1337/announce
 udp://190.22.59.205:1337/announce
 udp://191.101.229.236:1337/announce
