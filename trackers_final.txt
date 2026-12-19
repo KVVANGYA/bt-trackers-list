@@ -516,8 +516,8 @@ http://211.20.122.47:6969/announce
 http://211.22.29.93/announce
 http://211.23.142.127/announce
 http://211.23.142.127:6969/announce
-http://211.75.205.187/announce
 http://211.75.205.187:6969/announce
+http://211.75.205.187:80/announce
 http://211.75.205.188:6969/announce
 http://211.75.205.188:80/announce
 http://211.75.205.189/announce
@@ -1813,7 +1813,7 @@ https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
-https://tr.burnabyhighstar.com:443/announce
+https://tr.burnabyhighstar.com/announce
 https://tr.doogh.club/announce
 https://tr.fuckbitcoin.xyz:443/announce
 https://tr.highstar.shop/announce
@@ -1928,7 +1928,7 @@ https://tracker.lelux.fi:443/announce
 https://tracker.lenition.de/announce
 https://tracker.lilithraws.cf/announce
 https://tracker.lilithraws.org:443/announce
-https://tracker.linvk.com:443/announce
+https://tracker.linvk.com/announce
 https://tracker.logirl.moe/announce
 https://tracker.loli.co.nz/announce
 https://tracker.loligirl.cn/announce
