@@ -429,6 +429,7 @@ http://190.22.53.145:1337/announce
 http://190.22.55.78:1337/announce
 http://190.22.56.137:1337/announce
 http://190.22.59.205:1337/announce
+http://190.22.63.167:1337/announce
 http://191.23.121.129:6969/announce
 http://191.23.62.111:6969/announce
 http://191.23.62.139:6969/announce
@@ -519,8 +520,8 @@ http://211.23.142.127/announce
 http://211.23.142.127:6969/announce
 http://211.75.205.187/announce
 http://211.75.205.187:6969/announce
-http://211.75.205.188/announce
 http://211.75.205.188:6969/announce
+http://211.75.205.188:80/announce
 http://211.75.205.189/announce
 http://211.75.205.189:6969/announce
 http://211.75.205.190/announce
@@ -1810,7 +1811,7 @@ https://tr-zhuqiy-1.dgj055.icu/announce
 https://tr-zhuqiy-2.dgj055.icu/announce
 https://tr.aag.moe/announce
 https://tr.abiir.top:443/announce
-https://tr.abir.ga/announce
+https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
@@ -2397,6 +2398,7 @@ udp://190.22.53.145:1337/announce
 udp://190.22.55.78:1337/announce
 udp://190.22.56.137:1337/announce
 udp://190.22.59.205:1337/announce
+udp://190.22.63.167:1337/announce
 udp://191.101.229.236:1337/announce
 udp://191.23.121.129:6969/announce
 udp://191.23.62.111:6969/announce
