@@ -1016,6 +1016,7 @@ http://gshk.happy-host.com/test:80/announce
 http://h4.trakx.nibba.trade:80/announce
 http://hdreactor.org:2710/announce
 http://highteahop.top:6960/announce
+http://hj6quxfmmfeeyuxuqj3lqpbaptdfrq5vjsqvkpcau2b65lrj2cfq.b32.i2p:80/a
 http://home.kray.pw:6969/announce
 http://home.yxgz.club:6969/announce
 http://home.yxgz.vip:6969/announce
@@ -1273,6 +1274,7 @@ http://tracker-zhuqiy.dgj055.icu/announce
 http://tracker.004430.xyz:1337/announce
 http://tracker.1048576.cn:17272/announce
 http://tracker.23794.top:6969/announce
+http://tracker.2550505.my:80/announce
 http://tracker.acgnx.se/announce
 http://tracker.aibt.xyz:900/announce
 http://tracker.alaskantf.com:6969/announce
@@ -2127,6 +2129,7 @@ udp://135.125.202.143:6969/announce
 udp://135.125.236.64:6969/announce
 udp://135.126.26.82:6969/announce
 udp://135.181.197.114:1337/announce
+udp://137.131.42.163:6969/announce
 udp://138.124.183.78:6969/announce
 udp://138.186.10.167:1337/announce
 udp://138.199.241.244:6969/announce
@@ -3093,6 +3096,7 @@ udp://h85-235-17-132.cust.a3fiber.se:6969/announce
 udp://hbsy.zhuqiy.eu.org:6666/announce
 udp://hidden.torrentonline.cc:42069/announce
 udp://hificode.in:6969/announce
+udp://hj6quxfmmfeeyuxuqj3lqpbaptdfrq5vjsqvkpcau2b65lrj2cfq.b32.i2p:6969/a
 udp://home.kray.pw:6969/announce
 udp://home.yxgz.club:6969/announce
 udp://htz3.noho.st:6969/announce
@@ -3734,3 +3738,4 @@ wss://tracker.ghostchu-services.top/announce
 wss://tracker.magnetoo.io/announce
 wss://tracker.openwebtorrent.com:443/announce
 wss://tracker.webtorrent.dev/announce
+wss://webtorrent.opentrackr.com/announce
